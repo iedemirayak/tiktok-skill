@@ -1,0 +1,8 @@
+{
+  "marka": "Örnek Marka",
+  "kullanici_adi": "@ornekmarka",
+  "hitap": "siz",
+  "konular": ["konu 1", "konu 2"],
+  "cagri": "Ayrıntılar: ornekmarka.com",
+  "yasak_ifadeler": ["oyunun kurallarını değiştir", "devrim niteliğinde", "inanılmaz", "garanti"]
+}
